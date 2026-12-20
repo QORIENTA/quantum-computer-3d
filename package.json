@@ -1,0 +1,14 @@
+{
+  "name": "quantum-computer-3d",
+  "version": "1.0.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "commonjs",
+  "description": "A 12-part educational cutaway of a superconducting quantum computer.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

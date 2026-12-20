@@ -1,0 +1,15 @@
+# Only the reviewed public demonstration and its documentation.
+*
+!/.gitignore
+!/cryostat.js
+!/index.html
+!/LICENSE
+!/model.test.mjs
+!/package.json
+!/quantum-computer.glb
+!/README.md
+!/style.css
+!/viewer.js
+!/.github/
+!/.github/workflows/
+!/.github/workflows/ci.yml
